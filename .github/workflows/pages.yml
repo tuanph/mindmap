@@ -24,7 +24,7 @@ jobs:
       - name: Collect static site
         run: |
           mkdir site
-          cp index.html manifest.webmanifest logo.svg icon-*.png THIRD-PARTY-NOTICES.txt site/
+          cp index.html manifest.webmanifest logo.svg icon-*.png THIRD-PARTY-NOTICES.txt oauth-free-view.html site/
           cp *.js *.css *.woff *.woff2 site/
           test -s site/sw.js
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
