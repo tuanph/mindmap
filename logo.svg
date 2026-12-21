@@ -1,1 +1,11 @@
-<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg"><rect width="128" height="128" rx="34" fill="#6953db"/><g fill="white" stroke="white" stroke-width="9" stroke-linecap="round"><path d="M34 64H55Q64 64 64 54V41Q64 33 74 33H91M55 64Q64 64 64 75V87Q64 95 74 95H91" fill="none"/><circle cx="32" cy="64" r="9"/><circle cx="94" cy="33" r="8"/><circle cx="94" cy="95" r="8"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <rect width="128" height="128" rx="32" fill="#28594b"/>
+  <g fill="none" stroke="#faf9f6" stroke-width="8" stroke-linecap="round">
+    <path d="M33 95C33 58 71 79 71 43"/>
+    <path d="M44 73C57 63 84 78 94 89M46 72Q40 63 40 48"/>
+  </g>
+  <path fill="#c2dba7" d="M67 53C61 31 74 21 102 20C100 43 91 57 67 53Z"/>
+  <circle cx="40" cy="41" r="12" fill="#faf9f6"/>
+  <circle cx="33" cy="95" r="13" fill="#faf9f6"/>
+  <circle cx="94" cy="89" r="12" fill="#efc271"/>
+</svg>
